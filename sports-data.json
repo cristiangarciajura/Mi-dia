@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:57:18.792692+00:00",
+  "updatedAt": "2026-12-08T01:31:52.317734+00:00",
   "teams": {
     "madrid": {
       "fixtures": [],
@@ -13,6 +13,6 @@
   "fcf": {
     "fixtures": [],
     "standings": [],
-    "status": "No se pudo consultar la FCF: HTTP Error 403: Forbidden"
+    "status": "La FCF respondió, pero su página no publicó filas legibles (puede cargar datos dinámicamente)."
   }
 }
